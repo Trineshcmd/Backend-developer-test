@@ -1,0 +1,13 @@
+name = "solid-webhook"
+version = "0.1.0"
+description = "SOLID webhook listener"
+requires-python = ">=3.11"
+dependencies = [
+"fastapi",
+"uvicorn[standard]",
+"pydantic",
+"pydantic-settings",
+"sqlalchemy>=2.0",
+"aiosqlite",
+]
+factory = false
